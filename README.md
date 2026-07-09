@@ -6,6 +6,25 @@ Khyber Clinical CDSS is a Clinical Decision Support System developed using Pytho
 
 The system assists healthcare professionals by collecting patient information, maintaining examination records, and generating automated clinical alerts based on patient vital signs.
 
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/aimnkhan/khyber-clinical-cdss.git
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+python main.py
+```
 ## Technologies Used
 
 - Python
