@@ -72,6 +72,22 @@ Administrators can:
 
 ---
 
+## 💡 Skills Demonstrated
+
+- Python Programming
+- Desktop Application Development
+- PyQt6 GUI Design
+- SQLite Database Management
+- Object-Oriented Programming (OOP)
+- Authentication & Authorization
+- CRUD Operations
+- Clinical Decision Support Systems
+- Software Design
+- Database Integration
+- Problem Solving
+- User Interface Design
+
+---
 ## 📂 Project Structure
 
 ```text
